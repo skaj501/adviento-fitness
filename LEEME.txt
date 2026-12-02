@@ -1,0 +1,11 @@
+ADVIENTO FITNESS 2026
+1. Descomprimí el ZIP. Subí todos los archivos a la raíz de un repositorio público de GitHub (github.com).
+2. En Settings > Pages, seleccioná Deploy from a branch, main, / (root), Save.
+3. Abrí la URL HTTPS que GitHub Pages muestra cuando termina la publicación.
+4. Android: Chrome > menú > Instalar aplicación o Añadir a pantalla de inicio.
+5. iPhone: Safari > Compartir > Añadir a pantalla de inicio.
+6. Abrí la app online primero; en Ajustes comprobá que el modo offline esté preparado. Probá modo avión.
+7. Exportá respaldos JSON desde Ajustes. Importalos en otro dispositivo si querés trasladar registros.
+Los datos son locales al navegador/origen; no hay sincronización ni servidor de datos. No borres los datos del sitio sin respaldo.
+El cronómetro usa tiempo real, pero no garantiza alertas con pantalla bloqueada.
+No se requiere cuenta para usar la app una vez publicada.
